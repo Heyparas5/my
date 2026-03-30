@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>NovaCalc</title>
+    <link rel="stylesheet" href="./src/styles.css" />
+  </head>
+  <body>
+    <main class="app-shell" aria-label="Calculator app">
+      <section class="calculator" aria-label="Calculator">
+        <header class="screen" aria-live="polite">
+          <p class="screen__history" id="history"></p>
+          <p class="screen__value" id="display">0</p>
+        </header>
+
+        <section class="keypad" id="keypad" aria-label="Calculator keypad"></section>
+      </section>
+    </main>
+
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>
